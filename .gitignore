@@ -1,0 +1,31 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Private or large research artifacts
+data/
+datasets/
+checkpoints/
+weights/
+outputs/
+runs/
+logs/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.npz
+
+# Temporary files
+*.tmp
+*.log
